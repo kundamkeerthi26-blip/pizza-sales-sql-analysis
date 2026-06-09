@@ -1,0 +1,5 @@
+-- 7. DETERMINE THE DISTRIBUTION OF ORDERS BY HOUR OF THE DAY
+
+SELECT HOUR(order_time) as hour, COUNT(order_id) AS orders
+FROM orders
+GROUP BY hour;
